@@ -1,0 +1,7 @@
+Gerar certificado:
+
+ keytool -genkeypair -alias meuservidor -keyalg RSA -keysize 2048 -validity 365 -keystore keystore.jks -dname "CN=localhost, O=MinhaFaculdade, C=BR" -storepass senha123 -keypass senha123
+
+Verificar certificado:
+
+  keytool -list -v -keystore keystore.jks -storepass senha123
